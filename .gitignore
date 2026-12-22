@@ -1,0 +1,5 @@
+# Secrets and local data: never upload these
+.env
+*.db
+venv/
+__pycache__/
