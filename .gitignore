@@ -2,4 +2,5 @@
 .env
 *.db
 venv/
+.venv/
 __pycache__/
